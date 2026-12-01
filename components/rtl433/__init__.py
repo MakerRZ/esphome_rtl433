@@ -94,6 +94,7 @@ async def to_code(config):
     # Required CC1101 pins
     cg.add_build_flag(f"-DRF_MODULE_CS={config[CONF_CS_PIN]}")
     cg.add_build_flag(f"-DRF_MODULE_GDO0={config[CONF_GDO0_PIN]}")
+    cg.add_build_flag(f"-DRF_MODULE_RECEIVER_GPIO={config[CONF_GDO0_PIN]}")
 
     # GDO2 is optional: rtl_433_ESP only uses GDO0 for interrupt/data at
     # runtime.  RadioLib's Module() constructor accepts RADIOLIB_NC for the
