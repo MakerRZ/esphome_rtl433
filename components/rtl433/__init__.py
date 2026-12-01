@@ -87,7 +87,7 @@ async def to_code(config):
     )
     cg.add_library("SPI", None)
     cg.add_library("RadioLib", "^7.2.1")
-    cg.add_platformio_option("lib_ldf_mode", "chain+")
+    cg.add_platformio_option("lib_ldf_mode", "chain")
 
     # Always activate the CC1101 path in rtl_433_ESP
     cg.add_build_flag("-DRF_CC1101")
