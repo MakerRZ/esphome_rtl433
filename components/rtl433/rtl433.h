@@ -1,4 +1,3 @@
-
 #pragma once
 
 // Include ESPHome headers first, then undef Arduino macros that conflict
