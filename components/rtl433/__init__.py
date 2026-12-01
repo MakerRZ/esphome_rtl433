@@ -85,6 +85,7 @@ async def to_code(config):
         None,
         "https://github.com/NorthernMan54/rtl_433_ESP.git",
     )
+    cg.add_library("SPI", None)
     cg.add_library("RadioLib", "^7.2.1")
     cg.add_platformio_option("lib_ldf_mode", "chain+")
 
