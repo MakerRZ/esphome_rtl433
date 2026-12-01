@@ -1,5 +1,4 @@
 #pragma once
-
 // Include ESPHome headers first, then undef Arduino macros that conflict
 // with rtl_433_ESP's internal use of the same names.
 #include "esphome/core/component.h"
